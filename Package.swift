@@ -57,9 +57,7 @@ let package = Package(
         "BUILD",
         "Info.plist",
       ],
-      linkerSettings: [
-        .unsafeFlags(["-Xlinker", "-all_load"])
-      ]
+      linkerSettings: []
     ),
     // Separate test targets for each file to avoid naming conflicts:
     .testTarget(
